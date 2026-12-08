@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Hotel.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" href="Lesavanna Icon.ico">
+  <title>Le Savanna Hotel</title>
+</head>
+<body>
+  <header>
+      <h1>Le Savanna Country Lodge and Hotel</h1>
+      <h2>Feedback Form</h2>
+      <p>As you wrap up your stay with us, we'd really appreciate any feedback you have on how we did.</p>
+  </header>
+  <main>
+    <form method="post" action="https://formbold.com/s/98AB4">
+      <div class="introduction">
+        <label for="name" name="name" style="font-size: 18px;">Name:</label>
+        <input type="text" id="name" name="name" placeholder="E.g,,John Doe" required> 
+        <br>
+        <br>
+        <label for="name" name="email" style="font-size: 18px;">Email:</label>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required> 
+        <br>
+        <br>
+        <label for="phone" name="phone" style="font-size: 18px;">Phone:</label>
+        <input type="text" id="phone" name="phone" placeholder="+254 XXX XXX XXX" required>
+        <br>
+        <br>
+      </div>
+      <fieldset class="fieldsets" id="fieldset1">
+        <legend>
+          What Influenced Your Decisions To Stay at Our Hotel
+          (Check as many as you like)
+        </legend>
+        <input type="checkbox" id="ads" name="ads-checkbox">
+        <label for="ads">Advertisements</label>
+
+        <input id="location" type="checkbox" name="location-checkbox">
+        <label for="location">Location</label>
+
+        <input type="checkbox" id="recommended" name="recommended-checkbox">
+        <label for="recommended">Recommended by Someone</label>
+
+        <input type="checkbox" id="rep" name="rep-checkbox">
+        <label for="rep">Reputation</label>
+
+        <input type="checkbox" id="business" name="business-checkbox">
+        <label for="business">Business Reasons</label>
+
+        <input type="checkbox" id="price" name="price-checkbox">
+        <label for="price">Price</label>
+
+        <input type="checkbox" id="facilities" name="facilities-checkbox">
+        <label for="facilities">Recreational Facilities</label>
+
+        <input type="checkbox" id="regular" name="regular-checkbox">
+        <label for="regular">Im a Regular Customer</label>
+        <br>
+        <br>
+        <label for="comments">Any comments? (Optional)</label>
+        <br>
+        <textarea rows 10 id="comments" placeholder="Type here.." name="comment1"></textarea>
+      </fieldset>
+      <fieldset class="fieldsets" id="fieldset2">
+        <legend>How did you feel about the Hotel's services? <span>*</span></legend>
+        <table style="font-family: Roboto Condensed; font-size: 18px;">
+          <thead>
+            <th></th>
+            <th>Strongly Agree</th>
+            <th>Agree</th>
+            <th>Neutral</th>
+            <th>Disagree</th>
+            <th>Stronly Disagree</th>
+            <th>N/A</th>
+          </thead>
+          <tbody>
+            <tr>
+              <th>The check-in staff was polite</th>
+              <td><input type="radio" name="staff" class="radio"></td>
+              <td><input type="radio" name="staff" class="radio"></td>
+              <td><input type="radio" name="staff" class="radio"></td>
+              <td><input type="radio" name="staff" class="radio"></td>
+              <td><input type="radio" name="staff" class="radio"></td>
+              <td><input type="radio" name="staff" class="radio"></td>
+            </tr>
+            <tr>
+              <th>Someone was available to assist with my luggage</th>
+              <td><input type="radio" name="luggage" class="radio"></td>
+              <td><input type="radio" name="luggage" class="radio"></td>
+              <td><input type="radio" name="luggage" class="radio"></td>
+              <td><input type="radio" name="luggage" class="radio"></td>
+              <td><input type="radio" name="luggage" class="radio"></td>
+              <td><input type="radio" name="luggage" class="radio"></td>
+            </tr>
+            <tr>
+              <th>Room service was prompt</th>
+              <td><input type="radio" name="room" class="radio"></td>
+              <td><input type="radio" name="room" class="radio"></td>
+              <td><input type="radio" name="room" class="radio"></td>
+              <td><input type="radio" name="room" class="radio"></td>
+              <td><input type="radio" name="room" class="radio"></td>
+              <td><input type="radio" name="room" class="radio"></td>
+            </tr>
+            <tr>
+              <th>The pool was adequate</th>
+              <td><input type="radio" name="pool" class="radio"></td>
+              <td><input type="radio" name="pool" class="radio"></td>
+              <td><input type="radio" name="pool" class="radio"></td>
+              <td><input type="radio" name="pool" class="radio"></td>
+              <td><input type="radio" name="pool" class="radio"></td>
+              <td><input type="radio" name="pool" class="radio"></td>
+            </tr>
+            <tr>
+              <th>The fitness centre was adequate</th>
+              <td><input type="radio" name="fitness" class="radio"></td>
+              <td><input type="radio" name="fitness" class="radio"></td>
+              <td><input type="radio" name="fitness" class="radio"></td>
+              <td><input type="radio" name="fitness" class="radio"></td>
+              <td><input type="radio" name="fitness" class="radio"></td>
+              <td><input type="radio" name="fitness" class="radio"></td>
+            </tr>
+            <tr>
+              <th>The game room was adequate</th>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+              <td><input type="radio" name="gameroom" class="radio"></td>
+            </tr>
+            <tr>
+              <th>The hotel felt safe</th>
+              <td><input type="radio" name="safe" class="radio"></td>
+              <td><input type="radio" name="safe" class="radio"></td>
+              <td><input type="radio" name="safe" class="radio"></td>
+              <td><input type="radio" name="safe" class="radio"></td>
+              <td><input type="radio" name="safe" class="radio"></td>
+              <td><input type="radio" name="safe" class="radio"></td>
+            </tr>
+          </tbody>
+        </table>
+        <br>
+        <br>
+        <label for="comments">Any comments?(Optional)</label>
+        <br>
+        <textarea id="comments"  placeholder="Type here.." name="comment2"></textarea>
+      </fieldset>
+      <fieldset class="fieldsets" id="fieldset3">
+        <legend>How was your room?</legend>
+        <table style="font-family: Roboto Condensed; font-size: 18px;">
+          <thead>
+            <th></th>
+            <th>Strongly Agree</th>
+            <th>Agree</th>
+            <th>Neutral</th>
+            <th>Disagree</th>
+            <th>Stronly Disagree</th>
+            <th>N/A</th>
+          </thead>
+          <tbody>
+            <tr>
+              <th>The room was very clean</th>
+              <td><input type="radio" name="cleanroom" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="cleanroom" class="radio" value="Agree"></td>
+              <td><input type="radio" name="cleanroom" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="cleanroom" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="cleanroom" class="radio" value="Stronly Disagree"></td>
+              <td><input type="radio" name="cleanroom" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The furniture was in good condition</th>
+              <td><input type="radio" name="furniture" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="furniture" class="radio" value="Agree"></td>
+              <td><input type="radio" name="furniture" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="furniture" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="furniture" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="furniture" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The bed was comfortable</th>
+              <td><input type="radio" name="bed" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="bed" class="radio" value="Agree"></td>
+              <td><input type="radio" name="bed" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="bed" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="bed" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="bed" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The lighting was sufficient</th>
+              <td><input type="radio" name="light" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="light" class="radio" value="Agree"></td>
+              <td><input type="radio" name="light" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="light" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="light" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="light" class="radio" value="N/A"></td>
+              
+            </tr>
+            <tr>
+              <th>The temperature was appropriate</th>
+              <td><input type="radio" name="temperature" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="temperature" class="radio" value="Agree"></td>
+              <td><input type="radio" name="temperature" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="temperature" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="temperature" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="temperature" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The room view satisfied my expectations</th>
+              <td><input type="radio" name="roomview" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="roomview" class="radio" value="Agree"></td>
+              <td><input type="radio" name="roomview" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="roomview" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="roomview" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="roomview" class="radio" value="N/A"></td>
+            </tr>
+          </tbody>
+        </table>
+        <br>
+        <br>
+        <label for="comments">Any comments?(Optional)</label>
+        <br>
+        <textarea id="comments" placeholder="Type here.." name="comment3"></textarea>
+      </fieldset>
+      <fieldset class="fieldsets" id="fieldset4">
+        <legend>How was the restaurant?</legend>
+        <table style="font-family: Roboto Condensed; font-size: 18px;">
+          <thead>
+            <th></th>
+            <th>Strongly Agree</th>
+            <th>Agree</th>
+            <th>Neutral</th>
+            <th>Disagree</th>
+            <th>Stronly Disagree</th>
+            <th>N/A</th>
+          </thead>
+          <tbody>
+            <tr>
+              <th>The restaurant was clean</th>
+              <td><input type="radio" name="cleanres" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="cleanres" class="radio" value="Agree"></td>
+              <td><input type="radio" name="cleanres" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="cleanres" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="cleanres" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="cleanres" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The price of the food was reasonable</th>
+              <td><input type="radio" name="foodres" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="foodres" class="radio" value="Agree"></td>
+              <td><input type="radio" name="foodres" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="foodres" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="foodres" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="foodres" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>I like the foods on the menu</th>
+              <td><input type="radio" name="likemenu" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="likemenu" class="radio" value="Agree"></td>
+              <td><input type="radio" name="likemenu" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="likemenu" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="likemenu" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="likemenu" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>Food quality was good</th>
+              <td><input type="radio" name="goodfood" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="goodfood" class="radio" value="Agree"></td>
+              <td><input type="radio" name="goodfood" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="goodfood" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="goodfood" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="goodfood" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>Service quality was good</th>
+              <td><input type="radio" name="servicegood" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="servicegood" class="radio" value="Agree"></td>
+              <td><input type="radio" name="servicegood" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="servicegood" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="servicegood" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="servicegood" class="radio" value="N/A"></td>
+            </tr>
+            <tr>
+              <th>The staff was polite</th>
+              <td><input type="radio" name="staffgood" class="radio" value="Strongly Agree"></td>
+              <td><input type="radio" name="staffgood" class="radio" value="Agree"></td>
+              <td><input type="radio" name="staffgood" class="radio" value="Neutral"></td>
+              <td><input type="radio" name="staffgood" class="radio" value="Disagree"></td>
+              <td><input type="radio" name="staffgood" class="radio" value="Strongly Disagree"></td>
+              <td><input type="radio" name="staffgood" class="radio" value="N/A"></td>
+            </tr>
+          </tbody>
+        </table>
+        <br>
+        <br>
+        <label for="comments">Any comments?(Optional)</label>
+        <br>
+        <textarea id="comments" placeholder="Type here.." name="comment4"></textarea>
+      </fieldset>
+      <fieldset class="fieldsets" id="fieldset5">
+        <legend>Overall Rating</legend>
+        <div class="recommendation-group">
+          <label class="recommendation-radio">
+            <input type="radio" class="recommendation" value="1" name="/5">
+            <span>1</span>
+          </label>
+          <label class="recommendation-radio">
+            <input type="radio" class="recommendation" value="2" name="/5">
+            <span>2</span>
+          </label>
+          <label class="recommendation-radio">
+            <input type="radio" class="recommendation" value="3" name="/5">
+            <span>3</span>
+          </label>
+          <label class="recommendation-radio">
+            <input type="radio" class="recommendation" value="4" name="/5">
+            <span>4</span>
+          </label>
+          <label class="recommendation-radio">
+            <input type="radio" class="recommendation" value="5" name="/5">
+            <span>5</span>
+          </label>
+        </div>
+        <br>
+        <br>
+        <label for="comments">Any comments?<span aria-hidden="true">*</span></label>
+        <br>
+        <textarea id="comments" required placeholder="Type here..." name="comment5"></textarea>
+      </fieldset>
+      <hr>
+      <input type="submit" id="submit">
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,166 @@
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-image: url(Glossy\ Red\ and\ Gold\ Hospitality\ Emblem.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 180% auto;
+    
+}
+header {
+    background-image: url(Header\ \(1\)\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-position: unset;
+    background-size: cover;
+    text-align: center;
+}
+h1{
+    color: rgb(255, 251, 245, 0.8);
+    font-size: 40px;
+}
+h2 {
+    color: azure;
+    font-size: 30px;
+    text-decoration: underline;
+}
+p {
+    color: white;
+    text-decoration: underline;
+}
+#name {
+  height: 20px;
+  width: 250px;
+  border: solid 1px rgb(148, 148, 148);
+  border-radius: 8px;
+}
+#email {
+  height: 20px;
+  width: 250px;
+  border: solid 1px rgb(148, 148, 148);
+  border-radius: 8px;
+}
+#phone {
+  height: 20px;
+  width: 250px;
+  border: solid 1px rgb(148, 148, 148);
+  border-radius: 8px;
+}
+
+#name:focus {
+  outline-color: #999;
+}
+#email:focus {
+  outline-color: #999;
+}
+#phone:focus {
+  outline-color: #999;
+}
+
+#comments {
+    height: 80px;
+    width: 500px;
+    max-width: 500px;
+    min-width: 300px;
+    font-family: sans-serif;
+}
+
+#comments:focus {
+    outline-color: #999;
+}
+
+.fieldsets {
+    border-style: double;
+    border-color: burlywood;
+}
+#fieldset1 {
+   border-width: 3px;
+   
+}
+#fieldset2 {
+    border-width: 4px;
+    
+}
+#fieldset3 {
+    border-width: 5px;
+    
+}
+#fieldset4 {
+    border-width: 6px;
+    
+}
+#fieldset5 {
+    border-width: 7px;
+    
+}
+.radio {
+    accent-color: brown;
+    width: 20px;
+    height: 15px;
+}
+.radio:hover {
+    cursor: pointer;
+}
+.overall {
+    height: 24px;
+    width: 24px;
+}
+.stayagain {
+    height: 26px;
+    width: 26px;
+}
+
+/*Recommendation Rating*/
+
+.recommendation {
+    height: 26px;
+    width: 26px;
+}
+.recommendation-group {
+    display: flex;
+    gap: 10px;
+}
+.recommendation-radio input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.recommendation-radio span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 2px solid #999;
+    border-radius: 50%;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s;
+}
+.recommendation-radio input:checked + span {
+    background-color: rgb(189, 132, 79);
+    border-color: rgb(189, 132, 79);
+}
+.recommendation-radio input:focus-visible + span {
+    outline: 2px solid rgb(189, 132, 79);
+    outline-offset: 2px;
+    flex-direction: row-reverse;
+}
+
+/*Submit*/ 
+#submit {
+    height: 30px;
+    width: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 18px;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+}
+#submit:hover {
+    cursor: pointer;
+    background-color: rgb(255, 251, 243);
+}
+#submit:active {
+    transform: translateY(2px);
+    border: none;
+}
+

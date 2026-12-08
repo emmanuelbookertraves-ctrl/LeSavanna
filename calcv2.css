@@ -1,0 +1,75 @@
+body {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+    color :brown;
+    text-align: center;
+    text-decoration: wavy underline;
+}
+fieldset {
+    border: double rgb(99, 8, 8);
+    height: 500px;
+    width: 100px;
+    padding: 2rem;
+    border-radius: 10px;
+    border-width: 10px;
+    background-color: rgb(206, 198, 187);
+}
+#display {
+    height: 40px;
+    width: 280px;
+    border: solid;
+    border-radius: 8px;
+    border-bottom-style: outset;
+    background-color: rgb(203, 227, 221);
+}
+.custom-btn {
+    height: 50px;
+    width: 54px;
+    background-color:rgb(132, 131, 131);
+    font-size: large;
+    font-family: sans-serif;
+    border-radius: 6px;
+    border: solid;
+}
+.custom-btn:hover {
+    background-color: rgb(16, 58, 134);
+    cursor: pointer;
+}
+.custom-btn:active {
+    transform: translateY(3px);
+    border: transparent;
+}
+#on {
+    background-color: darkolivegreen;
+}
+#on:hover {
+    background-color: chartreuse;
+}
+#off {
+    background-color: rgb(170, 37, 37);
+}
+#off:hover {
+    background-color: red;
+}
+#del {
+    background-color: green;
+}
+#del:hover {
+    background-color: forestgreen;
+}
+#ac {
+    background-color: green;
+}
+#ac:hover {
+    background-color: forestgreen;
+}
+h2 {
+    font-family: Oswald;
+}
+h3 {
+    font-family: Oswald;
+}
